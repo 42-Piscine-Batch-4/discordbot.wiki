@@ -131,7 +131,7 @@ This project will be utilizing `prettier`, which will automatically format your 
 
 Check out this [article](https://www.digitalocean.com/community/tutorials/how-to-format-code-with-prettier-in-visual-studio-code) for a really informative way of using prettier and tutorial on how to install and format in Visual Studio Code.
 
-At the root of the project, there will be a .prettierrc file which will determine the coding style of this project, and ensure that every code written and committed will look correct.
+At the root of the project, there will be a `.prettierrc` file which will determine the coding style of this project, and ensure that every code written and committed will look correct.
 
 For those not using Visual Studio Code, run in the terminal:
 ```
