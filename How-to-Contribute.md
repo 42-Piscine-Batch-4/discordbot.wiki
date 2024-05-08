@@ -28,7 +28,7 @@ This article is a stub. (I don't use Visual Studio Code)
 
 <details><summary>LSP on Editors Which Are Not Visual Studio Code</summary>
 
-Install the [Typescript LSP](https://github.com/typescript-language-server/typescript-language-server). Run:
+Install the [Typescript LSP](https://github.com/typescript-language-server/typescript-language-server) by running:
 ```bash
 npm -g install typescript-language-server typescript
 ```
