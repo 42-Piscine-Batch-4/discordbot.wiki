@@ -68,7 +68,7 @@ npm -g install typescript-language-server typescript
 
 5. This will be your `BOT_TOKEN`. Copy it into your `.env` file.
 
-6. Scroll down to `Privileged Gateway Intents` and enable all intents.
+6. Scroll down to `Privileged Gateway Intents` and enable all options.
 
 7. Click on `OAuth2` in the left panel. You will find `CLIENT ID` under `Client Information`. Copy it into `CLIENT_ID` in your `.env` file.
 
