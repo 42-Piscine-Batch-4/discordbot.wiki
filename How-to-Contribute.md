@@ -138,6 +138,8 @@ npx prettier . --write
 
 Once you're satisfied with your changes, commit them with descriptive commit messages. Make sure to follow the [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/) format if possible.
 
+Make sure that you manually `git add <filename>` when adding a new command so that the new file is not ignored.
+
 ## Pushing Changes to the Repository
 In order for your changes to apply, you will have to create Pull Requests! You can read more about it in this [Tutorial](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request).
 
@@ -149,6 +151,7 @@ In order for your changes to apply, you will have to create Pull Requests! You c
    the `main` branch and fix any merge conflicts along the way.
 5. Git will show which files have merge conflicts. Open the files with a preferred editor to fix the merge conflicts.
 6. Remember to run the `prettier` formatter again, just to be sure.
+7. `git add` the files that were changed, and `git commit`.
 7. `git push origin <branch-name>` - Push the changes to the remote, the branch will then be uploaded to GitHub.
 8. Create pull request - In the repository homepage, there should now be a notification that says
     ```
