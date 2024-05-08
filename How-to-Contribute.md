@@ -74,9 +74,9 @@ npm -g install typescript-language-server typescript
 
 8. Check the pinned messages in our Discord's project channel under `#project-collaborations` for the `NIGHT_API_KEY`, then copy it into your `.env` file.
 
-9. Go back to the Discord Developer Portal.
+9. Go back to the Application Developer Portal.
 
-10. Under `Installation`, set the Authorization Methods to `Guild Install`.
+10. Under `Installation`, set `Authorization Methods` to `Guild Install`.
 
 11. Under `Install Link`, click on the dropdown and select `Discord Provided Link`.
 
