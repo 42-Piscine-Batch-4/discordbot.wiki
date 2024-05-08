@@ -40,7 +40,7 @@ npm -g install typescript-language-server typescript
 
 2. You will be brought to a page titled `Create a new fork`. Click the `Create fork` button on the bottom right.
 
-3. Clone the forked repository to your local machine. In your forked repository homepage, there should be a green `Code` button. Click it and select one of the possible ways to clone the repository.
+3. In your forked repository homepage, there should be a green `Code` button. Click it and select one of the possible ways to clone the repository. Clone the forked repository to your local machine.
 
 4. Navigate to the project directory:
     ```bash
