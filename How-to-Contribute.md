@@ -19,7 +19,7 @@ Before getting started, ensure you have the following installed on your machine:
 Go to [Node.js download](https://nodejs.org/en/download) and pick your preferred download option.
 </details>
 
-<details><summary>LSP on Editors not Visual Studio Code</summary>
+<details><summary>LSP on Editors Which Are Not Visual Studio Code</summary>
 
 You may want to use the Typescript [LSP](https://microsoft.github.io/language-server-protocol/) in your editor. Run:
 ```bash
