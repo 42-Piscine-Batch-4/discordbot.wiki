@@ -159,7 +159,7 @@ In order for your changes to apply, you will have to create Pull Requests! You c
 4. `git fetch && git merge origin/main` - Merge the changes with the remote version of
    the `main` branch and fix any merge conflicts along the way.
 5. Git will show which files have merge conflicts. Open the files with a preferred editor to fix the merge conflicts.
-6. Remember to run `prettier` again, just to be sure.
+6. Remember to run the `prettier` formatter again, just to be sure.
 7. `git push origin <branch-name>` - Push the changes to the remote, the branch will then be uploaded to GitHub.
 8. Create pull request - In your forked repository homepage, there should now be a notification that says
     ```
