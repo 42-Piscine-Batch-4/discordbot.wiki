@@ -35,19 +35,15 @@ npm -g install typescript-language-server typescript
 </details>
 
 ## Installation
-#### Forking the Repository
-1. Fork this repository to your own account. The `Fork` button is in the top right corner in the repository homepage, next to `Watch` and `Star`.
+#### Cloning the Repository
+1. In the repository homepage, there should be a green `Code` button. Click it and select one of the possible ways to clone the repository. Clone the repository to your local machine.
 
-2. You will be brought to a page titled `Create a new fork`. Click the `Create fork` button on the bottom right.
-
-3. In your forked repository homepage, there should be a green `Code` button. Click it and select one of the possible ways to clone the repository. Clone the forked repository to your local machine.
-
-4. Navigate to the project directory:
+2. Navigate to the project directory:
     ```bash
     cd discordbot
     ```
 
-5. Install dependencies:
+3. Install dependencies:
     ```bash
     npm install
     ```
@@ -145,13 +141,6 @@ Once you're satisfied with your changes, commit them with descriptive commit mes
 ## Pushing Changes to the Repository
 In order for your changes to apply, you will have to create Pull Requests! You can read more about it in this [Tutorial](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request).
 
-#### Updating your forked repository
-- Go to your forked repository homepage on GitHub. It should have a line that says
-    ```
-    This branch is _ commits behind 42-Piscine-Batch-4/discordbot:main
-    ```
-    if there are any new updates. If so, ensure that you have selected the `main` branch in the top left, then `Sync fork` below the message.
-
 #### The Roby Workflow(TM) to create a pull request
 1. `git checkout main` - Go to main branch for the most updated released version.
 2. `git pull` - Ensure that the main branch is updated with the latest changes.
@@ -161,14 +150,14 @@ In order for your changes to apply, you will have to create Pull Requests! You c
 5. Git will show which files have merge conflicts. Open the files with a preferred editor to fix the merge conflicts.
 6. Remember to run the `prettier` formatter again, just to be sure.
 7. `git push origin <branch-name>` - Push the changes to the remote, the branch will then be uploaded to GitHub.
-8. Create pull request - In your forked repository homepage, there should now be a notification that says
+8. Create pull request - In the repository homepage, there should now be a notification that says
     ```
     <branch-name> had recent pushes _ ago
     ```
 9. Click `Compare & pull request`. You will be brought to a page called `Comparing changes`.
 10. The grey box should be in this format:
     ```
-    base repository: 42-Piscine-Batch-4/discordbot base:main <- head repository: <username>/discordbot compare: <branch-name>
+    base:main <- compare: <branch-name>   Able to merge.
     ```
     Make changes to the title and description as you see fit, then click `Create pull request` below.
 11. Wait for approval.
