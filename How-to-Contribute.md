@@ -173,3 +173,10 @@ In order for your changes to apply, you will have to create Pull Requests! You c
     Make changes to the title and description as you see fit, then click `Create pull request` below.
 11. Wait for approval.
 12. Done!
+
+## Conclusion
+Thank you for contributing to our Discord bot project! Your contributions help improve the bot for all users. If you have any questions or need assistance, feel free to reach out to the project maintainers.
+
+## Happy coding!
+All the best!
+Good luck with coding! Feel free to ask any team members for information if you're confused about anything.
