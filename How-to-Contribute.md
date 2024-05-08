@@ -151,8 +151,7 @@ In order for your changes to apply, you will have to create Pull Requests! You c
    the `main` branch and fix any merge conflicts along the way.
 5. Git will show which files have merge conflicts. Open the files with a preferred editor to fix the merge conflicts.
 6. Remember to run the `prettier` formatter again, just to be sure.
-7. `git add` the files that were changed, and `git commit`. Changed files can be checked by running
-    `git status --ignored`.
+7. `git add` the files that were changed, and `git commit`. Changed files can be checked by running........`git status --ignored`.
 7. `git push origin <branch-name>` - Push the changes to the remote, the branch will then be uploaded to GitHub.
 8. Create pull request - In the repository homepage, there should now be a notification that says
     ```
