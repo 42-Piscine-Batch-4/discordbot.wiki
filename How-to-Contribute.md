@@ -128,7 +128,7 @@ alias rdev="npm run command ; npm run dev"
 #### Formatting your code
 This project will be utilizing `prettier`, which will automatically format your code.
 
-Check out this [Article](https://www.digitalocean.com/community/tutorials/how-to-format-code-with-prettier-in-visual-studio-code) for a really informative way of using prettier and tutorial on how to install and format in Visual Studio Code.
+Check out this [article](https://www.digitalocean.com/community/tutorials/how-to-format-code-with-prettier-in-visual-studio-code) for a really informative way of using prettier and tutorial on how to install and format in Visual Studio Code.
 
 At the root of the project, there will be a .prettierrc file which will determine the coding style of this project, and ensuring that every code written and committed will look correct.
 
