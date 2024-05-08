@@ -146,7 +146,7 @@ Once you're satisfied with your changes, commit them with descriptive commit mes
 In order for your changes to apply, you will have to create Pull Requests! You can read more about it in this [Tutorial](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request).
 
 #### Updating your forked repository
-- Go to your forked repository homepage on GitHub. If there are new updates, it should have a line that says
+- Go to your forked repository homepage on GitHub. It should have a line that says
     ```
     This branch is _ commits behind 42-Piscine-Batch-4/discordbot:main
     ```
