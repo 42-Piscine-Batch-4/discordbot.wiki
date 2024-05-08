@@ -121,7 +121,7 @@ This article is a stub. Someone with knowledge please fill this up.
 <details><summary>Alias commands to make your life easier</summary>
 
 ```bash
-alias rdev="npm run command ; npm run dev"
+alias rdev="npm run command; npm run dev"
 ```
 </details>
 
