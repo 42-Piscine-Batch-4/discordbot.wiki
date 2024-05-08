@@ -85,7 +85,7 @@ npm -g install typescript-language-server typescript
 13. Now use the `Discord Provided Link` to add your bot to the server!
 
 > [!NOTE]
-> Do not share the contents in your `.env` file!
+> Do not share the contents of your `.env` file!
 
 ## Making Changes
 #### Making a new branch
