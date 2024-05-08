@@ -120,10 +120,16 @@ This article is a stub. Someone with knowledge please fill this up.
 
 <details><summary>Alias commands to make your life easier</summary>
 
-```
+```bash
 alias rdev="npm run command ; npm run dev"
 ```
 </details>
+
+#### Formatting your code
+Format the code to have a uniform style across the files. Run:
+```
+npx prettier . --write
+```
 
 #### Committing Changes
 
@@ -146,16 +152,17 @@ In order for your changes to apply, you will have to create Pull Requests!. You 
 4. `git fetch && git merge origin/main` - Merge the changes with the remote version of
    the `main` branch and fix any merge conflicts along the way.
 5. Git will show which files have merge conflicts. Open the files with a preferred editor to fix the merge conflicts.
-6. `git push origin <branch-name>` - Push the changes to the remote, the branch will then be uploaded to GitHub.
-7. Create pull request - In your forked repository homepage, there should now be a notification that says
+6. Remember to run `prettier` again, just to be sure.
+7. `git push origin <branch-name>` - Push the changes to the remote, the branch will then be uploaded to GitHub.
+8. Create pull request - In your forked repository homepage, there should now be a notification that says
     ```
     <branch-name> had recent pushes _ ago
     ```
-8. Click `Compare & pull request`. You will be brought to a page called `Comparing changes`.
-9. The grey box should be in this format:
+9. Click `Compare & pull request`. You will be brought to a page called `Comparing changes`.
+10. The grey box should be in this format:
     ```
     base repository: 42-Piscine-Batch-4/discordbot base:main <- head repository: <username>/discordbot compare: <branch-name>
     ```
     Make changes to the title and description as you see fit, then click `Create pull request` below.
-10. Wait for approval.
-11. Done!
+11. Wait for approval.
+12. Done!
