@@ -23,7 +23,7 @@ You may also want to run an [LSP](https://microsoft.github.io/language-server-pr
 
 <details><summary>LSP on Visual Studio Code</summary>
 
-This article is a stub. Someone with knowledge please fill this up.
+This article is a stub. (I don't use Visual Studio Code)
 </details>
 
 <details><summary>LSP on Editors Which Are Not Visual Studio Code</summary>
