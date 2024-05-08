@@ -19,18 +19,20 @@ Before getting started, ensure you have the following installed on your machine:
 Go to [Node.js download](https://nodejs.org/en/download) and pick your preferred download option.
 </details>
 
+
 You may also want to run an [LSP](https://microsoft.github.io/language-server-protocol/) which will provide type definitions amongst other benefits.
-<details><summary>LSP on Editors Which Are Not Visual Studio Code</summary>
+
+- <details><summary>LSP on Visual Studio Code</summary>
+
+This article is a stub. Someone with knowledge please fill this up.
+</details>
+
+- <details><summary>LSP on Editors Which Are Not Visual Studio Code</summary>
 
 Install the [Typescript LSP](https://github.com/typescript-language-server/typescript-language-server). Run:
 ```bash
 npm -g install typescript-language-server typescript
 ```
-</details>
-
-<details><summary>LSP on Visual Studio Code</summary>
-
-This article is a stub. Someone with knowledge please fill this up.
 </details>
 
 ## Installation
