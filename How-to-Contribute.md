@@ -112,16 +112,18 @@ This article is a stub. Someone with knowledge please fill this up.
 #### Testing Changes
 
 - Run the bot in development mode using the following command:
-
-  ```bash
-  npm run dev
-  ```
-- If you want to add a new command, run
   ```bash
   npm run command; npm run dev
   ```
 
 - Test your changes thoroughly to ensure they work as expected. Interact with the bot in your Discord server to verify the functionality of your changes.
+
+<details><summary>Alias commands to make your life easier</summary>
+
+```
+alias rdev="npm run command ; npm run dev"
+```
+</details>
 
 #### Committing Changes
 
