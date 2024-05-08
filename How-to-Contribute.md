@@ -143,7 +143,7 @@ npx prettier . --write
 Once you're satisfied with your changes, commit them with descriptive commit messages. Make sure to follow the [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/) format if possible.
 
 ## Pushing Changes to the Repository
-In order for your changes to apply, you will have to create Pull Requests!. You can read more about it in this [Tutorial](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request).
+In order for your changes to apply, you will have to create Pull Requests! You can read more about it in this [Tutorial](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request).
 
 #### Updating your forked repository
 - Go to your forked repository homepage on GitHub. If there are new updates, it should have a line that says
