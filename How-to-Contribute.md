@@ -63,7 +63,7 @@ npm -g install typescript-language-server typescript
     NIGHT_API_KEY=SOMEVERYLONGSTRING
     ```
 
-3. To get the values, first go to the [Application Developer Portal](https://discord.com/developers/applications) and click on `New Application`.
+3. To get the values, first go to the [Discord Developer Portal](https://discord.com/developers/applications) and click on `New Application`.
 4. You will now be in the bot application page. Under `SETTINGS` in the left panel, click `Bot`, then click `Reset Token`.
 
 5. This will be your `BOT_TOKEN`. Copy it into your `.env` file.
@@ -74,13 +74,13 @@ npm -g install typescript-language-server typescript
 
 8. Check the pinned messages in our Discord's project channel under `#project-collaborations` for the `NIGHT_API_KEY`, then copy it into your `.env` file.
 
-9. Go back to the Application Developer Portal.
+9. Go back to the Discord Developer Portal.
 
 10. Under `Installation`, set `Authorization Methods` to `Guild Install`.
 
 11. Under `Install Link`, click on the dropdown and select `Discord Provided Link`.
 
-12. Under Default Install Settings, set the Guild Install scopes to `applications.commands` and `bot`, with permissions set to `Administrator`.
+12. Under `Default Install Settings`, set the `Guild Install` scopes to `applications.commands` and `bot`, with permissions set to `Administrator`.
 
 13. Now use the `Discord Provided Link` to add your bot to the server!
 
